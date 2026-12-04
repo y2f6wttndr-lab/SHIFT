@@ -1,0 +1,16 @@
+TAMBOUR v2 — à faire sur GitHub (branche v2, ou main) après avoir copié les fichiers de ce zip à leur place :
+
+FICHIERS À SUPPRIMER :
+  www/interface/arpeggiateur.js
+  www/interface/bassline.js
+  www/interface/index.html
+  www/interface/midi-ios.js
+  www/interface/smart-presets.js
+  www/interface/text-to-speech.js
+  www/moteur/arpeggiateur.js
+  www/moteur/bassline.js
+  www/moteur/module-303.js   (déplacé vers www/moteur/modules/module-303.js)
+  www/moteur/module-echantillons.js   (déplacé vers www/moteur/modules/module-echantillons.js)
+  www/moteur/smart-presets.js
+  www/moteur/text-to-speech.js
+  www/ui-arp.js
